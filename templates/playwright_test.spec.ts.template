@@ -1,0 +1,62 @@
+// {{FLOW_NAME}} - Test Suite
+// Auto-generated on {{GENERATED_DATE}}
+// Follows the reference framework pattern: run() wrapper + namedStep blocks
+// NOTE: this template is a documentation reference only.
+//       The actual spec is built programmatically by FrameworkTemplate.generate_test_file().
+
+import { test } from './testSetup';
+import {{CLASS_NAME}}Page from '../pages/{{CLASS_NAME}}Page.pages';
+import { getTestToRun, shouldRun, readExcelData } from '../util/csvFileManipulation';
+import { attachScreenshot, namedStep } from '../util/screenshot';
+
+const path = require('path');
+const fs = require('fs');
+
+let executionList: any[];
+
+test.beforeAll(() => {
+  executionList = getTestToRun(path.join(__dirname, '../testmanager.xlsx'));
+});
+
+test.describe('{{FLOW_NAME}}', () => {
+  let {{FILE_NAME}}Page: {{CLASS_NAME}}Page;
+
+  const run = (name: string, fn: ({ page }, testinfo: any) => Promise<void>) =>
+    (shouldRun(name) ? test : test.skip)(name, fn);
+
+  run('{{FLOW_NAME}}', async ({ page }, testinfo) => {
+    {{FILE_NAME}}Page = new {{CLASS_NAME}}Page(page);
+
+    const testCaseId = testinfo.title;
+    const testRow: Record<string, any> = executionList?.find((row: any) => row['TestCaseID'] === testCaseId) ?? {};
+
+    const defaultDataStem = (() => {
+      const core = testCaseId.replace(/[^a-z0-9]+/gi, ' ').trim();
+      if (!core) return 'TestData';
+      return core.split(/\s+/).map((part) => part.charAt(0).toUpperCase() + part.slice(1)).join('');
+    })();
+
+    const defaultDatasheetName = `${defaultDataStem}Data.xlsx`;
+    const defaultIdColumn = `${defaultDataStem}ID`;
+    const defaultReferenceId = `${defaultDataStem}001`;
+
+    const dataSheetName = String(testRow?.['DatasheetName'] ?? '').trim() || defaultDatasheetName;
+    const idColumn = String(testRow?.['IDName'] ?? '').trim() || defaultIdColumn;
+    const excelReferenceId = String(testRow?.['ReferenceID'] ?? '').trim() || defaultReferenceId;
+    const sheetTab = String(testRow?.['SheetTab'] ?? '').trim() || 'Sheet1';
+
+    const dataPath = path.join(__dirname, '../data', dataSheetName);
+
+    if (!fs.existsSync(dataPath)) {
+      throw new Error(`Data file not found: ${dataPath}`);
+    }
+
+    const dataRow = readExcelData(dataPath, sheetTab, excelReferenceId, idColumn);
+
+    if (!dataRow || Object.keys(dataRow).length === 0) {
+      throw new Error(`No data found for ReferenceID: ${excelReferenceId} in ${dataSheetName}`);
+    }
+
+    // {{TEST_CASES}}
+  });
+});

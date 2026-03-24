@@ -1,0 +1,573 @@
+{
+  "metadataVersion": "2025.minimal",
+  "flowId": "Create-Invioce-trail1",
+  "startTime": "2026-03-16T11:40:00.016820",
+  "startUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?fndThemeName=Vision_Default",
+  "browser": "chromium",
+  "actions": [
+    {
+      "action": "click",
+      "timestamp": 1773641435600,
+      "pageUrl": "https://idcs-cc13141c359e40e988a775eee6d89035.identity.oraclecloud.com/ui/v1/signin",
+      "pageTitle": "Cloud Sign In",
+      "visibleText": "Username",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input data-oj-internal=\"\" autocapitalize=\"none\" autocomplete=\"off\" autofocus=\"\" type=\"text\" class=\"oj-inputtext-input oj-text-field-input oj-component-initnode\" placeholder=\"\" id=\"idcs-signin-basic-signin-form-username|input\">",
+        "selector": {
+          "css": "#idcs-signin-basic-signin-form-username|input",
+          "xpath": "//input[@id=//label[normalize-space(.)='Username']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641438978,
+      "pageUrl": "https://idcs-cc13141c359e40e988a775eee6d89035.identity.oraclecloud.com/ui/v1/signin",
+      "pageTitle": "Cloud Sign In",
+      "visibleText": "Username",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input data-oj-internal=\"\" autocapitalize=\"none\" autocomplete=\"off\" autofocus=\"\" type=\"text\" class=\"oj-inputtext-input oj-text-field-input oj-component-initnode\" placeholder=\"\" id=\"idcs-signin-basic-signin-form-username|input\">",
+        "selector": {
+          "css": "#idcs-signin-basic-signin-form-username|input",
+          "xpath": "//input[@id=//label[normalize-space(.)='Username']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641440209,
+      "pageUrl": "https://idcs-cc13141c359e40e988a775eee6d89035.identity.oraclecloud.com/ui/v1/signin",
+      "pageTitle": "Cloud Sign In",
+      "visibleText": "Password",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input data-oj-internal=\"\" type=\"password\" class=\"oj-inputpassword-input oj-text-field-input oj-component-initnode\" placeholder=\"\" id=\"idcs-signin-basic-signin-form-password|input\">",
+        "selector": {
+          "css": "#idcs-signin-basic-signin-form-password|input",
+          "xpath": "//input[@id=//label[normalize-space(.)='Password']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641443108,
+      "pageUrl": "https://idcs-cc13141c359e40e988a775eee6d89035.identity.oraclecloud.com/ui/v1/signin",
+      "pageTitle": "Cloud Sign In",
+      "visibleText": "Password",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input data-oj-internal=\"\" type=\"password\" class=\"oj-inputpassword-input oj-text-field-input oj-component-initnode\" placeholder=\"\" id=\"idcs-signin-basic-signin-form-password|input\">",
+        "selector": {
+          "css": "#idcs-signin-basic-signin-form-password|input",
+          "xpath": "//input[@id=//label[normalize-space(.)='Password']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641444004,
+      "pageUrl": "https://idcs-cc13141c359e40e988a775eee6d89035.identity.oraclecloud.com/ui/v1/signin",
+      "pageTitle": "Cloud Sign In",
+      "visibleText": "Next",
+      "pageId": "page-1",
+      "element": {
+        "html": "<button aria-labelledby=\"idcs-signin-basic-signin-form-submit_oj6|text\" class=\"oj-button-button\" style=\"touch-action: none;\"><div class=\"oj-button-label\"><span id=\"idcs-signin-basic-signin-form-submit_oj6|text\" class=\"oj-button-text\"><span class=\"\"><!--oj-bind-text value='[[bundle('signin.generic.next')]]'--><!--ko text:bundle('signin.generic.next')-->Next<!--/ko--><!--/oj-bind-text--></span></span></div></button>",
+        "selector": {
+          "css": "oj-button#idcs-signin-basic-signin-form-submit > button.oj-button-button",
+          "xpath": "//button[normalize-space(.)='Next']",
+          "playwright": {
+            "byRole": "getByRole('button', { name: 'Next' })",
+            "byText": "getByText('Next')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641456685,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?fndThemeName=Vision_Default&_adf.ctrl-state=ed3tlff4d_1&_adf.no-new-window-redirect=true&_afrLoop=3987811990099792&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0",
+      "pageTitle": "Oracle Fusion Cloud Applications",
+      "visibleText": "Navigator",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a id=\"pt1:_UISmmLink\" title=\"Navigator\" class=\"p_AFHoverTarget TabletNavigatorIcon svg-glob xko p_AFIconOnly\" onclick=\"this.focus();return false;\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 28 28\" class=\"svg-bkgd06 xi6\" width=\"24\" height=\"24\" id=\"pt1:_UISmmLink::icon\" role=\"img\" aria-label=\"Navigator\" aria-hidden=\"true\" _afrsvg=\"true\"><title>Navigator</title><g><path class=\"svg-shortcut\" d=\"M28 42.5l-3 2.7v-1.7c-.4 0-1.4 0-2.5.6-1.3 1-1.5 1.6-1.5 1.6s-.4-1.2.8-2.7c1.2-1.6 2.6-1.7 3.2-1.6v-1.6l3 2.7z\"></path></g><g><path class=\"svg-cluster\" d=\"M28.5 41.3c.6 0 1.2.5 1.2 1.2s-.6 1.2-1.2 1.2-1.2-.5-1.2-1.2.5-1.2 1.2-1.2zm-4 0c.6 0 1.2.5 1.2 1.2s-.6 1.2-1.2 1.2c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2zm-4 0c.7 0 1.2.5 1.2 1.2s-.5 1.2-1.2 1.2-1.2-.5-1.2-1.2.5-1.2 1.2-1.2z\"></path></g><g><path class=\"svg-icon16\" d=\"m25 22h-22v-2h22zm0-7h-22v-2h22zm0-7h-22v-2h22z\"></path></g><g><path class=\"svg-outline\" d=\"M3 7H25M3 14H25M3 21H25\"></path></g></svg></a>",
+        "selector": {
+          "css": "#pt1:_UISmmLink",
+          "xpath": "//a[normalize-space(.)='Navigator']",
+          "playwright": {
+            "byRole": "getByRole('link', { name: 'Navigator' })",
+            "byText": "getByText('Navigator')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641466544,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?fndThemeName=Vision_Default&_adf.ctrl-state=ed3tlff4d_1&_adf.no-new-window-redirect=true&_afrLoop=3987811990099792&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0",
+      "pageTitle": "Oracle Fusion Cloud Applications",
+      "visibleText": "Payables",
+      "pageId": "page-1",
+      "element": {
+        "html": "<div id=\"pt1:_UISnvr:0:nvgpgl2_groupNode_payables\" title=\"Payables\" class=\"p_AFHoverTarget navmenu-header x1a\"><div><span class=\"x3a0\">Payables</span></div><div><a id=\"pt1:_UISnvr:0:nvgcil_groupNode_payables\" title=\"Expand Payables\" class=\"svg-func svg-highlight size12 xko\" style=\"padding-top: 2.5px; width: 20.58px;\" onclick=\"this.focus();return false;\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" id=\"pt1:_UISnvr:0:nvgcil_groupNode_payables::icon\" class=\"xi6\" aria-hidden=\"true\" _afrsvg=\"true\"><g><path class=\"svg-icon03\" d=\"M13.083,7L11.973,5.98,7.988,9.965,4.027,5.98l-1.078.985L7.973,12.02l0.043-.039L8.058,12.02Z\"></path></g></svg><span class=\"xmv\"> </span></a></div></div>",
+        "selector": {
+          "css": "#pt1:_UISnvr:0:nvgpgl2_groupNode_payables",
+          "xpath": "//div[normalize-space(.)='Payables']",
+          "playwright": {
+            "byText": "getByText('Payables')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641468868,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FuseWelcome?fndThemeName=Vision_Default&_adf.ctrl-state=ed3tlff4d_1&_adf.no-new-window-redirect=true&_afrLoop=3987811990099792&_afrWindowMode=2&_afrWindowId=null&_afrFS=16&_afrMT=screen&_afrMFW=1280&_afrMFH=720&_afrMFDW=1280&_afrMFDH=720&_afrMFC=8&_afrMFCI=0&_afrMFM=0&_afrMFR=96&_afrMFG=0&_afrMFS=0&_afrMFO=0",
+      "pageTitle": "Oracle Fusion Cloud Applications",
+      "visibleText": "Invoices",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a id=\"pt1:_UISnvr:0:nv_itemNode_payables_payables_invoices\" title=\"Invoices\" class=\"p_AFHoverTarget svg-func svg-navmenu size24 x3a2 x3a3 xko\" onclick=\"this.focus();return false;\" href=\"#\"><svg xmlns=\"http://www.w3.org/2000/svg\" class=\"svg-bkgd01 xi6\" width=\"32\" height=\"32\" viewBox=\"0 0 48 48\" id=\"pt1:_UISnvr:0:nv_itemNode_payables_payables_invoices::icon\" aria-hidden=\"true\" _afrsvg=\"true\"><g><path class=\"svg-shortcut\" d=\"M28 42.5l-3 2.7v-1.7c-.4 0-1.4 0-2.5.6-1.3 1-1.5 1.6-1.5 1.6s-.4-1.2.8-2.7c1.2-1.6 2.6-1.7 3.2-1.6v-1.6l3 2.7z\"></path></g><g><path class=\"svg-cluster\" d=\"M28.5 41.3c.6 0 1.2.5 1.2 1.2s-.6 1.2-1.2 1.2-1.2-.5-1.2-1.2.5-1.2 1.2-1.2zm-4 0c.6 0 1.2.5 1.2 1.2s-.6 1.2-1.2 1.2c-.7 0-1.2-.5-1.2-1.2s.5-1.2 1.2-1.2zm-4 0c.7 0 1.2.5 1.2 1.2s-.5 1.2-1.2 1.2-1.2-.5-1.2-1.2.5-1.2 1.2-1.2z\"></path></g><g><path class=\"svg-icon12\" d=\"M34 10H14c-1.6 0-2 .5-2 2v24c0 1.5.6 2 2 2h20c1.3 0 2-.5 2-2V12c0-1.5-.4-2-2-2zm-2 23H16v-2h16v2zm0-5H16v-2h16v2zm0-5H16v-2h16v2zm0-5H16v-2h16v2z\"></path></g><g><path class=\"svg-outline\" d=\"M33.44 11.03c1.61 0 2 .51 2 2V35a1.74 1.74 0 0 1-2 2H15.47c-1.4 0-2-.53-2-2V13c0-1.47.39-1.93 2-2z\"></path><path class=\"svg-outline\" d=\"M31.57 17H17.43m14.1 4.5h-14.1m14.14 4.97H17.43M31.46 31h-14\"></path></g></svg><span class=\"xmv\">Invoices</span></a>",
+        "selector": {
+          "css": "#pt1:_UISnvr:0:nv_itemNode_payables_payables_invoices",
+          "xpath": "//a[normalize-space(.)='Invoices']",
+          "playwright": {
+            "byRole": "getByRole('link', { name: 'Invoices' })",
+            "byText": "getByText('Invoices')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641482520,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Invoice Workbench - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a id=\"_FOpt1:_FOr1:0:_FONSr2:0:_FOTsdiitemNode_InvoiceWorkbench_FndTasksList::disAcr\" href=\"#\" onclick=\"return false;\"><img id=\"_FOpt1:_FOr1:0:_FONSr2:0:_FOTsdiitemNode_InvoiceWorkbench_FndTasksList::icon\" src=\"/fscmUI/images/func_panellist_32_ena.png\" title=\"Tasks\" alt=\"Tasks\" class=\"x1gf\"></a>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:_FOTsdiitemNode_InvoiceWorkbench_FndTasksList::disAcr",
+          "xpath": "//a[@id='_FOpt1:_FOr1:0:_FONSr2:0:_FOTsdiitemNode_InvoiceWorkbench_FndTasksList::disAcr']",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641486050,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Invoice Workbench - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Create Invoice",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a id=\"_FOpt1:_FOr1:0:_FONSr2:0:_FOTRaT:0:RAtl1\" class=\"p_AFHoverTarget xml\" onclick=\"this.focus();return false;\" href=\"#\">Create Invoice</a>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:_FOTRaT:0:RAtl1",
+          "xpath": "//a[normalize-space(.)='Create Invoice']",
+          "playwright": {
+            "byRole": "getByRole('link', { name: 'Create Invoice' })",
+            "byText": "getByText('Create Invoice')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641544178,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Business Unit",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\" style=\"width:13.4em;\" class=\"xpj\" size=\"25\" type=\"text\" value=\"Japan Business Unit\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" aria-expanded=\"false\" aria-live=\"off\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Business Unit']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641546377,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "*Business Unit\t\nAutocompletes on TAB",
+      "pageId": "page-1",
+      "element": {
+        "html": "<tr class=\"p_AFFocusTarget p_AFHoverTarget xpi\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\"><td class=\"xvs x4z\"><span class=\"p_rqi\"><span title=\"Required\" class=\"xf\">*</span></span><label class=\"x2t1\" for=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\">Business Unit</label></td><td valign=\"top\" nowrap=\"\" class=\"x18w\"><span id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::cntnr\" class=\"xuu\" style=\"width:auto;\"><div id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2lovPopupId\" style=\"display:none\"><div style=\"top:auto;right:auto;left:auto;bottom:auto;width:auto;height:auto;position:relative;\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2lovPopupId::content\"></div></div><input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\" style=\"width:13.4em;\" class=\"xpj\" size=\"25\" type=\"text\" value=\"Japan Business Unit\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" aria-expanded=\"false\" aria-live=\"off\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::_afrautosuggestpopup\" autocomplete=\"off\"><span id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::cntnrSpan\" class=\"x1tk\"><span class=\"x1o3\"><a tabindex=\"-1\" class=\"x1o2\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::lovIconId\" title=\"Search: Business Unit\"></a></span></span><div id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" class=\"p_OraHiddenLabel\">Autocompletes on TAB</div></span><div id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::dropdownPopup\" style=\"display:none\"><div style=\"top:auto;right:auto;left:auto;bottom:auto;width:auto;height:auto;position:relative;\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::dropdownPopup::content\"></div></div></td></tr>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2",
+          "xpath": "//tr[normalize-space(.)='*Business UnitAutocompletes on TAB']",
+          "playwright": {
+            "byText": "getByText('*Business Unit\t\nAutocompletes on TAB')"
+          }
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641547537,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Business Unit",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\" style=\"width:13.4em;\" class=\"xpj\" size=\"25\" type=\"text\" value=\"Japan Business Unit\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" aria-expanded=\"false\" aria-live=\"off\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Business Unit']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641552056,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Business Unit",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\" style=\"width:13.4em;\" class=\"xpj\" size=\"25\" type=\"text\" value=\"Japan Business Unit\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" aria-expanded=\"false\" aria-live=\"off\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Business Unit']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "change",
+      "timestamp": 1773641554832,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Business Unit",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2\" style=\"width:13.4em;\" class=\"xpj\" size=\"25\" type=\"text\" value=\"Japan Business Unit\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::desc\" aria-expanded=\"true\" aria-live=\"off\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Business Unit']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641554916,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "UK Business Unit",
+      "pageId": "page-1",
+      "element": {
+        "html": "<li role=\"option\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::su0\" data-afr-value=\"UK Business Unit\" data-afr-label=\"UK Business Unit\" class=\"AFAutoSuggestItem\">UK Business Unit</li>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic2::su0",
+          "xpath": "//li[@role='option' and normalize-space(.)='UK Business Unit']",
+          "playwright": {
+            "byRole": "getByRole('option', { name: 'UK Business Unit' })",
+            "byText": "getByText('UK Business Unit')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641569419,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Supplier",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3\" style=\"width:15.0em;\" class=\"x2c\" size=\"25\" type=\"text\" value=\"\" aria-expanded=\"false\" aria-live=\"off\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::desc\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Supplier']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641570304,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Supplier",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3\" style=\"width:15.0em;\" class=\"x2c\" size=\"25\" type=\"text\" value=\"\" aria-expanded=\"false\" aria-live=\"off\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::desc\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Supplier']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "change",
+      "timestamp": 1773641572435,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Supplier",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3\" style=\"width:15.0em;\" class=\"x2c\" size=\"25\" type=\"text\" value=\"\" aria-expanded=\"true\" aria-live=\"off\" role=\"combobox\" aria-describedby=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::desc\" aria-autocomplete=\"list\" aria-owns=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::_afrautosuggestpopup\" autocomplete=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Supplier']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641572490,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Dell Inc. 1255 123455  Dell Inc CORPORATION",
+      "pageId": "page-1",
+      "element": {
+        "html": "<li role=\"option\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::su0\" data-afr-value=\"Dell Inc.\" data-afr-label=\"Dell Inc. 1255 123455  Dell Inc CORPORATION\" class=\"AFAutoSuggestItem\">Dell Inc. 1255 123455  Dell Inc CORPORATION</li>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:ic3::su0",
+          "xpath": "//li[@role='option' and normalize-space(.)='Dell Inc. 1255 123455 Dell Inc CORPORATION']",
+          "playwright": {
+            "byRole": "getByRole('option', { name: 'Dell Inc. 1255 123455  Dell Inc CORPORATION' })",
+            "byText": "getByText('Dell Inc. 1255 123455  Dell Inc CORPORATION')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641578316,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Number",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2\" style=\"width:14.7em; \" class=\"x25\" size=\"28\" autocomplete=\"off\" maxlength=\"50\" type=\"text\" aria-live=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Number']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641581278,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Number",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2\" style=\"width:14.7em; \" class=\"x25\" size=\"28\" autocomplete=\"off\" maxlength=\"50\" type=\"text\" aria-live=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i2::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Number']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641582594,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Amount",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3\" style=\"text-align: right;width:9.62em;\" class=\"x25\" size=\"16\" autocomplete=\"off\" type=\"text\" aria-live=\"off\" aria-label=\"Amount\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Amount']/@for]",
+          "playwright": {
+            "byRole": "getByRole('textbox', { name: 'Amount' })",
+            "byLabel": "getByLabel('Amount')"
+          }
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641585550,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Amount",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3\" style=\"text-align: right;width:9.62em;\" class=\"x25\" size=\"16\" autocomplete=\"off\" type=\"text\" aria-live=\"off\" aria-label=\"Amount\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:r2:0:i3::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Amount']/@for]",
+          "playwright": {
+            "byRole": "getByRole('textbox', { name: 'Amount' })",
+            "byLabel": "getByLabel('Amount')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641614242,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Expand Lines",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a role=\"button\" aria-expanded=\"false\" aria-controls=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sh2::content\" aria-label=\"Expand Lines\" href=\"#\" onclick=\"this.focus();return false\" class=\"x1az x1tn\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sh2::_afrDscl\" title=\"Expand Lines\"></a>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sh2::_afrDscl",
+          "xpath": "//a[@role='button' and @aria-label='Expand Lines' and @title='Expand Lines']",
+          "playwright": {
+            "byRole": "getByRole('button', { name: 'Expand Lines' })",
+            "byLabel": "getByLabel('Expand Lines')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641640824,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Item",
+      "pageId": "page-1",
+      "element": {
+        "html": "<select id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so12::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so12\" class=\"x2h\" title=\"Item\" _afov=\"1\"><option value=\"0\" title=\"Freight\">Freight</option><option value=\"1\" selected=\"\" title=\"Item\">Item</option><option value=\"2\" title=\"Miscellaneous\">Miscellaneous</option></select>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so12::content",
+          "xpath": "//select[@id=//label[normalize-space(.)='Type']/@for]",
+          "playwright": {
+            "byRole": "getByRole('combobox', { name: 'Item' })",
+            "byText": "getByText('Freight\nItem\nMiscellaneous')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641643818,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Amount",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26\" style=\"text-align: right;width:auto;\" class=\"x25\" size=\"15\" autocomplete=\"off\" type=\"text\" value=\"\" aria-live=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Amount']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "input",
+      "timestamp": 1773641659402,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Amount",
+      "pageId": "page-1",
+      "element": {
+        "html": "<input id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26::content\" name=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26\" style=\"text-align: right;width:auto;\" class=\"x25\" size=\"15\" autocomplete=\"off\" type=\"text\" value=\"\" aria-live=\"off\">",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:i26::content",
+          "xpath": "//input[@id=//label[normalize-space(.)='Amount']/@for]",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641671371,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Search: Distribution Set",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a tabindex=\"-1\" class=\"x1o2\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so13::lovIconId\" title=\"Search: Distribution Set\"></a>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so13::lovIconId",
+          "xpath": "//a[@title='Search: Distribution Set']",
+          "playwright": {}
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641675186,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Equipment Expense (Full)",
+      "pageId": "page-1",
+      "element": {
+        "html": "<td style=\"line-height:14px;\" nowrap=\"\" class=\"xen\" tabindex=\"-1\"><span class=\"x2ey\" style=\"white-space: nowrap\">Equipment Expense (Full)</span></td>",
+        "selector": {
+          "css": "div#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:at2:_ATp:ta2:0:so13::dropdownPopup::dropDownContent::db > table.x1hg > tbody > tr.p_AFSelected.p_AFFocused.xem > td.xen",
+          "xpath": "//td[normalize-space(.)='Equipment Expense (Full)']",
+          "playwright": {
+            "byText": "getByText('Equipment Expense (Full)')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641696387,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "Expand Taxes",
+      "pageId": "page-1",
+      "element": {
+        "html": "<a role=\"button\" aria-expanded=\"false\" aria-controls=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sdh1::content\" aria-label=\"Expand Taxes\" href=\"#\" onclick=\"this.focus();return false\" class=\"x1az x1tn\" id=\"_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sdh1::_afrDscl\" title=\"Expand Taxes\"></a>",
+        "selector": {
+          "css": "#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:sdh1::_afrDscl",
+          "xpath": "//a[@role='button' and @aria-label='Expand Taxes' and @title='Expand Taxes']",
+          "playwright": {
+            "byRole": "getByRole('button', { name: 'Expand Taxes' })",
+            "byLabel": "getByLabel('Expand Taxes')"
+          }
+        }
+      }
+    },
+    {
+      "action": "click",
+      "timestamp": 1773641712006,
+      "pageUrl": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "pageTitle": "Create Invoice - Invoices - Oracle Fusion Cloud Applications",
+      "visibleText": "6.00",
+      "pageId": "page-1",
+      "element": {
+        "html": "<span class=\"x2ey\" style=\"white-space: nowrap\">6.00</span>",
+        "selector": {
+          "css": "div#_FOpt1:_FOr1:0:_FONSr2:0:MAnt2:1:pm1:r1:0:ap1:AT1:_ATp:ATt1::db > table.x1hg.x1i4 > tbody > tr.p_AFFocused.xem.p_AFSelected > td.xen > span.x2ey",
+          "xpath": "//span[contains(@class, 'x2ey') and normalize-space(.)='6.00']",
+          "playwright": {
+            "byText": "getByText('6.00')"
+          }
+        }
+      }
+    }
+  ],
+  "pages": {
+    "page-1": {
+      "pageId": "page-1",
+      "url": "https://fa-esfe-dev19-saasfademo1.ds-fa.oraclepdemos.com/fscmUI/faces/FndOverview?_adf.ctrl-state=ed3tlff4d_5&pageParams=fndGlobalItemNodeId%3DitemNode_payables_payables_invoices&fndGlobalItemNodeId=itemNode_payables_payables_invoices&_afrLoop=3987835906322371",
+      "title": "Invoice Workbench - Invoices - Oracle Fusion Cloud Applications",
+      "openedAt": "2026-03-16T11:40:21.532253"
+    }
+  },
+  "endTime": "2026-03-16T11:45:25.645998",
+  "totalActions": 32,
+  "totalPages": 1
+}
